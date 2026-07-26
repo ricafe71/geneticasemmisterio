@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como Ler seu Laudo — Genética sem Mistério</title>
+<meta name="description" content="Passo a passo prático para ler e interpretar um exame nutrigenético: gene, SNP, genótipo e interpretação, explicados.">
+<meta name="author" content="Ricardo Amarante Fernando">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">Genética sem Mistério <span>·</span> do DNA ao seu exame nutrigenético</a>
+  <a class="navlink" href="index.html">Início</a>
+  <a class="navlink" href="dna-genes-cromossomos.html">DNA, Genes e Cromossomos</a>
+  <a class="navlink" href="snp-rs-alelos-genotipo.html">SNP, rs, Alelos e Genótipo</a>
+  <a class="navlink" href="homozigoto-heterozigoto.html">Homo x Heterozigoto</a>
+  <a class="navlink" href="nutrigenetica-nutrigenomica.html">Nutrigenética</a>
+  <a class="navlink current" href="como-ler-laudo.html">Como Ler seu Laudo</a>
+  <a class="navlink" href="exemplos-praticos.html">Exemplos Práticos</a>
+  <a class="navlink" href="glossario-faq.html">Glossário e FAQ</a>
+  <a class="navlink" href="genetica-nao-e-destino.html">Genética Não é Destino</a>
+</nav>
+<div class="trail">
+  <a class="" href="index.html" title="Início">1</a>
+  <a class="" href="dna-genes-cromossomos.html" title="DNA, Genes e Cromossomos">2</a>
+  <a class="" href="snp-rs-alelos-genotipo.html" title="SNP, rs, Alelos e Genótipo">3</a>
+  <a class="" href="homozigoto-heterozigoto.html" title="Homo x Heterozigoto">4</a>
+  <a class="" href="nutrigenetica-nutrigenomica.html" title="Nutrigenética">5</a>
+  <a class="current" href="como-ler-laudo.html" title="Como Ler seu Laudo">6</a>
+  <a class="" href="exemplos-praticos.html" title="Exemplos Práticos">7</a>
+  <a class="" href="glossario-faq.html" title="Glossário e FAQ">8</a>
+  <a class="" href="genetica-nao-e-destino.html" title="Genética Não é Destino">9</a>
+</div>
+
+<section class="hero" style="min-height:38vh;padding:2.2rem 2rem 1.4rem">
+  <span class="eyebrow">Módulo 6 de 9</span>
+  <h1 style="font-size:clamp(1.6rem,4vw,2.6rem)">Como Ler seu Laudo Nutrigenético</h1>
+  <p>Um laudo pode parecer cheio de códigos, mas costuma seguir uma lógica simples. Veja parte por parte.</p>
+</section>
+<div class="seq-strip"><span>ATCGGCTAAGCTTACGGATCCGTAAGCTTGGATCCAAGCTTGATATCGAATTCCTGCAGCCCGGGGGATCC ATCGGCTAAGCTTACGGATCCGTAAGCTTGGATCCAAGCTTGATATCGAATTCCTGCAGCCCGGGGGATCC</span></div>
+
+<main>
+
+<h2>As partes de um resultado</h2>
+<p>Um laudo nutrigenético pode mostrar algo assim:</p>
+
+<div class="laudo-box">
+  <div class="laudo-row"><span class="k">Gene</span><span class="v">MTHFR</span></div>
+  <div class="laudo-row"><span class="k">SNP</span><span class="v">rs1801133</span></div>
+  <div class="laudo-row"><span class="k">Genótipo</span><span class="v">CT</span></div>
+  <div class="laudo-row"><span class="k">Resultado</span><span class="v">Heterozigoto</span></div>
+  <div class="laudo-row"><span class="k">Interpretação</span><span class="v">pode estar associado a diferenças no metabolismo do folato</span></div>
+</div>
+
+<div class="grid">
+  <div class="card"><h4>Gene</h4><p>O trecho do DNA relacionado a uma função biológica.</p></div>
+  <div class="card"><h4>SNP / rs</h4><p>O ponto específico analisado, com seu código de identificação.</p></div>
+  <div class="card"><h4>Genótipo</h4><p>As duas letras que a pessoa possui naquele ponto.</p></div>
+  <div class="card"><h4>Homo/Heterozigoto</h4><p>Mostra se as duas letras são iguais ou diferentes.</p></div>
+  <div class="card"><h4>Interpretação</h4><p>O que estudos científicos sugerem sobre aquela variação.</p></div>
+  <div class="card"><h4>Recomendação</h4><p>Como essa informação pode ajudar na personalização — sempre considerando o contexto.</p></div>
+</div>
+
+<h2>Experimente ler um resultado</h2>
+<p class="muted">Escolha um gene abaixo para ver como cada parte do laudo se conecta.</p>
+
+<div class="reader-tool">
+  <label for="gene-select" style="display:block;color:var(--muted);font-size:.85rem;margin-bottom:8px">Selecione um gene:</label>
+  <select id="gene-select">
+    <option value="">— escolha —</option>
+    <option value="mthfr">MTHFR (folato)</option>
+    <option value="cyp1a2">CYP1A2 (cafeína)</option>
+    <option value="lct">LCT (lactose)</option>
+    <option value="vdr">VDR (vitamina D)</option>
+  </select>
+  <div class="reader-output" id="reader-output"></div>
+</div>
+
+<h2>Passo a passo para ler seu laudo</h2>
+<ol>
+  <li>Veja qual gene está sendo analisado.</li>
+  <li>Observe o código rs.</li>
+  <li>Confira seu genótipo.</li>
+  <li>Identifique se é homozigoto ou heterozigoto.</li>
+  <li>Leia a interpretação com cautela.</li>
+  <li>Veja se o laudo informa o nível de evidência.</li>
+  <li>Relacione com sua alimentação, sintomas e exames laboratoriais.</li>
+  <li>Converse com um profissional antes de mudar dieta ou suplementos.</li>
+</ol>
+
+<div class="callout">Não leia um SNP isolado como uma verdade absoluta.<br>Leia como uma pista dentro de um contexto maior.</div>
+
+<div class="pager"><a class="prev" href="nutrigenetica-nutrigenomica.html"><span class="dir">← Anterior</span>Nutrigenética</a><a class="next" href="exemplos-praticos.html"><span class="dir">Próximo →</span>Exemplos Práticos</a></div>
+
+</main>
+
+<footer>
+  <p>🧬 <strong>Genética sem Mistério</strong> — do DNA ao seu exame nutrigenético</p>
+  <p style="margin-top:8px">Conteúdo educacional · Julho de 2026</p>
+  <p class="small">As informações deste site têm finalidade educativa e não substituem consulta com médico, nutricionista ou outro profissional de saúde habilitado. Exames nutrigenéticos devem ser interpretados junto com histórico de saúde, alimentação, exames laboratoriais, sintomas, medicamentos, estilo de vida e objetivos individuais.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
