@@ -224,6 +224,14 @@ footer{
   background:var(--bg2);margin-top:40px;
 }
 footer p.small{font-size:.78rem;max-width:600px;margin:14px auto 0}
+footer .footer-links{
+  display:flex;gap:18px;justify-content:center;flex-wrap:wrap;
+  margin:16px 0 4px;
+}
+footer .footer-links a{
+  color:var(--accent);text-decoration:none;font-size:.85rem;
+}
+footer .footer-links a:hover{text-decoration:underline}
 
 /* FIXED CTA BAR */
 body.has-fixed-cta{padding-bottom:68px}
